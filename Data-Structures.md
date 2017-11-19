@@ -1,4 +1,4 @@
-Response Structures
+Client API Response Structures
 -------------------------------
 * [`gameInit`](#gameInit)  
 
@@ -16,3 +16,6 @@ Response Structures
     }
 }
 ```
+
+Session Object Structure
+-------------------------
