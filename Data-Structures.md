@@ -19,3 +19,17 @@ Client API Response Structures
 
 Session Object Structure
 -------------------------
+
+```javascript
+{
+    "learning_engine": <LearningEngine Object>,
+    "game_meta": {
+        "player_pos": [ (player1_x, player1_y), (player2_x, player2_y) ],
+        "obstacles": [ (x1, y1), ... (xn, yn) ], // List of tuples (x,y) representing the coordinates of the obstacles on the game grid. n can be a maximum of sqrt(grid_width*grid_height)
+         "grid_height": Int,
+         "grid_width": Int
+     },
+     "action": String, //string representing user's latest move (can be 'up', 'down', 'left', or 'right)
+     "turn": Int //represents if user/opponent assumes player 1 or player 2 role (can be 1 or 2)
+}
+```
